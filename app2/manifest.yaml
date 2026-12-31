@@ -54,7 +54,7 @@ metadata:
 spec:
     ingressClassName: alb
     rules:
-    - host: "app2.daws81s.online"
+    - host: "app2.hariprasad123456.online"
       http:
         paths:
         - pathType: Prefix
